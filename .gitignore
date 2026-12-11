@@ -1,0 +1,40 @@
+# ---- Data (push qilinmaydi) ----
+*.csv
+*.json
+*.txt
+*.log
+*.zip
+*.db
+*.sqlite3
+lex_uz_content*/
+lex_uz_sublinks/
+publish_contents/
+results/
+results_new/
+
+# Kerakli config fayllar
+!requirements.txt
+!package.json
+!package-lock.json
+
+# ---- Alohida git repolar (o'z remote'lari bor) ----
+Dobek-back/
+lex_uz_parse/
+
+# ---- Muhit / build ----
+.env
+.env.*
+!.env.example
+__pycache__/
+*.pyc
+.venv/
+venv/
+node_modules/
+dist/
+build/
+
+# ---- IDE / OS ----
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
